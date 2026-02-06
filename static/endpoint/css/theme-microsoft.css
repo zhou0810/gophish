@@ -1,0 +1,152 @@
+/*
+ * Microsoft-Style Theme
+ * Mimics the familiar Microsoft/Office 365 sign-in page layout.
+ * Usage: <link rel="stylesheet" href="/static/css/theme-microsoft.css">
+ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #1b1b1b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.login-container, .card, form {
+  width: 100%;
+}
+
+.login-container, .card {
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.login-container, .card, .login-box {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  padding: 2.75rem 2.5rem;
+}
+
+h1, h2, h3, .title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 0.25rem;
+  color: #1b1b1b;
+}
+
+.subtitle, .description, p {
+  text-align: left;
+  color: #1b1b1b;
+  font-size: 0.8125rem;
+  margin-bottom: 1rem;
+}
+
+.logo, .brand-logo {
+  display: block;
+  max-height: 24px;
+  margin-bottom: 1.25rem;
+}
+
+label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: #1b1b1b;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="url"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.375rem 0.5rem;
+  font-size: 0.9375rem;
+  border: none;
+  border-bottom: 2px solid #afafaf;
+  border-radius: 0;
+  background: #fff;
+  color: #1b1b1b;
+  transition: border-color 0.15s ease;
+  margin-bottom: 1.25rem;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-bottom-color: #0067b8;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+input::placeholder {
+  color: #767676;
+}
+
+button[type="submit"],
+input[type="submit"],
+.btn-primary {
+  width: 100%;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #0067b8;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  margin-top: 1rem;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover,
+.btn-primary:hover {
+  background-color: #005da6;
+}
+
+.form-group, .field {
+  margin-bottom: 1rem;
+}
+
+a {
+  color: #0067b8;
+  text-decoration: none;
+  font-size: 0.8125rem;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #005da6;
+}
+
+.footer, .form-footer {
+  text-align: left;
+  margin-top: 1.25rem;
+  font-size: 0.75rem;
+  color: #767676;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  font-size: 0.8125rem;
+  color: #1b1b1b;
+  margin-bottom: 1rem;
+}
